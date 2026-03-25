@@ -1,0 +1,14 @@
+# WordPress Theme .gitignore
+.DS_Store
+Thumbs.db
+node_modules/
+npm-debug.log
+yarn-error.log
+.idea/
+.vscode/
+*.swp
+*.bak
+*.tmp
+*.log
+.git/
+# Never ignore the theme files themselves, but you might want to ignore certain IDE configs.
